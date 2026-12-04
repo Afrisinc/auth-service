@@ -1,5 +1,5 @@
 {
-  "name": "@homexa/auth-service",
+  "name": "auth-service",
   "version": "1.0.0",
   "description": "Authentication microservice with Fastify, TypeScript, and Prisma ORM. Handles user registration, login, password reset, and user profile management.",
   "homepage": "https://github.com/yourusername/backend-template",
